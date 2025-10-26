@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pengaturan Velveta</title>
+  <link rel="stylesheet" href="settings.css" />
+</head>
+<body>
+  <div class="settings-wrapper">
+    <h1>⚙️ Pengaturan Akun</h1>
+
+    <section>
+      <label for="language">Bahasa:</label>
+      <select id="language">
+        <option value="id">Indonesia</option>
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="zh">中文</option>
+        <option value="ms">Melayu</option>
+      </select>
+    </section>
+
+    <section>
+      <label for="theme">Mode Tampilan:</label>
+      <select id="theme">
+        <option value="light">Terang</option>
+        <option value="dark">Gelap</option>
+      </select>
+    </section>
+
+    <section>
+      <h2>Informasi Akun</h2>
+      <p><strong>Nama:</strong> <span id="username"></span></p>
+      <p><strong>Email:</strong> <span id="email"></span></p>
+    </section>
+
+    <section>
+      <h2>Kelola Akun</h2>
+      <input type="text" id="newUsername" placeholder="Ganti Nama Pengguna" />
+      <input type="email" id="newEmail" placeholder="Ganti Email" />
+      <input type="password" id="newPassword" placeholder="Ganti Password" />
+      <button id="updateBtn">Simpan Perubahan</button>
+    </section>
+
+    <button id="logoutBtn">🚪 Keluar</button>
+  </div>
+
+  <script type="module" src="supabase.js"></script>
+  <script type="module" src="settings.js"></script>
+</body>
+</html>

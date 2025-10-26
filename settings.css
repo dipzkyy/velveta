@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f0fa;
+  color: #333;
+  padding: 2rem;
+}
+
+.settings-wrapper {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+h1, h2 {
+  color: #6A0DAD;
+}
+
+section {
+  margin-bottom: 1.5rem;
+}
+
+input, select, button {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.7rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #6A0DAD;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background: #8e44ad;
+}
